@@ -7,7 +7,7 @@ TOKEN = "8847042022:AAEsicisffKacfB52cWltdY09jT4OogUogQ"
 VIDEO_FILE_ID = "AAMCBAADGQEAAylrDegvILlV8_pdpBPISDFC3NHJ4wACxCIAAvsCcFDni4-K8Sj1KwEAB20AAz0E"
 
 bot = telebot.TeleBot(TOKEN)
-app = Flask(-name-)
+app = Flask(_name_)
 
 @app.route('/')
 def home():
